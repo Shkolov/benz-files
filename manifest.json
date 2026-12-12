@@ -10,7 +10,7 @@
       "version": "2026.12",
       "size": "100 МБ",
       "url": "https://github.com/Shkolov/benz-files/releases/download/v1/dma.zip",
-      "sha256": "7d6e7bbf82b1e200ed41b85d5bc971f4d6e085d85fd382f332084ee65ebd51a0",
+      "sha256": "a1ffa77b60e0c99ae62ca5dfac75fc5b9646f2ebb2ea99cf10bff4207eefd973",
       "fileName": "dma.zip",
       "action": "extract",
       "setup": true,
