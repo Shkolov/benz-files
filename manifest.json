@@ -1,0 +1,80 @@
+{
+  "name": "BENZ",
+  "updated": "2026-12-13",
+  "items": [
+    {
+      "id": "dma-pack",
+      "category": "dma",
+      "name": "Всё для DMA",
+      "description": "Драйверы, библиотеки и компоненты одним архивом. Программа установит всё сама.",
+      "version": "2026.12",
+      "size": "~165 МБ",
+      "url": "https://github.com/Shkolov/benz-files/releases/download/v1/dma.zip",
+      "sha256": "",
+      "fileName": "dma.zip",
+      "action": "extract",
+      "setup": true,
+      "contents": [
+        "Драйвер FT601 (порт DATA)",
+        "CH341 · CH343 · CH347 · CH375",
+        "KMBox Pro / Net, MAKCU",
+        "Библиотеки leechcore, vmm, FTD3XX",
+        "Visual C++ x64 и DirectX 9",
+        "Чёрный фон для Fuser"
+      ],
+      "folder": "dma guide"
+    },
+    {
+      "id": "warface",
+      "category": "game",
+      "name": "Warface",
+      "badge": "WF",
+      "description": "Все нужные файлы для Warface.",
+      "version": "1.0",
+      "size": "469 МБ",
+      "url": "https://github.com/Shkolov/benz-files/releases/download/v1/warface.zip",
+      "sha256": "bfb5e85c7467950ff2f070651a6317bef56fd727ce03a8a9ca74acb548038737",
+      "fileName": "warface.zip",
+      "action": "extract",
+      "icon": "/games/warface.png",
+      "paths": [
+        "benz\\icons",
+        "benz\\maps"
+      ]
+    },
+    {
+      "id": "pubg",
+      "category": "game",
+      "name": "PUBG",
+      "badge": "PG",
+      "description": "Все нужные файлы для PUBG.",
+      "version": "1.0",
+      "size": "3,2 МБ",
+      "url": "https://github.com/Shkolov/benz-files/releases/download/v1/pubg.zip",
+      "sha256": "b37789328cc202ff55db0d4220cc32dafaeb6598637be9b97abffd5fb92d08de",
+      "fileName": "pubg.zip",
+      "action": "extract",
+      "icon": "/games/pubg.png",
+      "paths": [
+        "Assets"
+      ]
+    },
+    {
+      "id": "robrun",
+      "category": "game",
+      "name": "Rob Run",
+      "badge": "RR",
+      "description": "Все нужные файлы для Rob Run.",
+      "version": "1.0",
+      "size": "94 МБ",
+      "url": "https://github.com/Shkolov/benz-files/releases/download/v1/robrun.zip",
+      "sha256": "a06fa323784b2825459f04be63a833f2895e61e46e7fff63ea3e225231438780",
+      "fileName": "robrun.zip",
+      "action": "extract",
+      "icon": "/games/robrun.png",
+      "paths": [
+        "benz\\robrun"
+      ]
+    }
+  ]
+}
