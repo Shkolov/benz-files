@@ -3,28 +3,6 @@
   "updated": "2026-12-13",
   "items": [
     {
-      "id": "dma-pack",
-      "category": "dma",
-      "name": "Всё для DMA",
-      "description": "Драйверы, библиотеки и компоненты одним архивом. Программа установит всё сама.",
-      "version": "2026.12",
-      "size": "~165 МБ",
-      "url": "https://github.com/Shkolov/benz-files/releases/download/v1/dma.zip",
-      "sha256": "",
-      "fileName": "dma.zip",
-      "action": "extract",
-      "setup": true,
-      "contents": [
-        "Драйвер FT601 (порт DATA)",
-        "CH341 · CH343 · CH347 · CH375",
-        "KMBox Pro / Net, MAKCU",
-        "Библиотеки leechcore, vmm, FTD3XX",
-        "Visual C++ x64 и DirectX 9",
-        "Чёрный фон для Fuser"
-      ],
-      "folder": "dma guide"
-    },
-    {
       "id": "warface",
       "category": "game",
       "name": "Warface",
