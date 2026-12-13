@@ -27,6 +27,21 @@
       ]
     },
     {
+      "id": "benz-loader",
+      "category": "loader",
+      "name": "Лоадер BENZ",
+      "name_en": "BENZ loader",
+      "description": "Основная программа BENZ. Скачается рядом с BENZ Tool Kit.",
+      "description_en": "The main BENZ program. It downloads next to BENZ Tool Kit.",
+      "version": "2026.12.13",
+      "size": "5,8 МБ",
+      "size_en": "5.8 MB",
+      "url": "https://benz-dolbaeb.online/files/Benz-Loader.exe",
+      "sha256": "7ebf967e7be2dacaadef6b38dc32bd8c79de4ae70cceb6cfbd8a192d742964e6",
+      "fileName": "Benz loader.exe",
+      "dest": "app"
+    },
+    {
       "id": "warface",
       "category": "game",
       "name": "Warface",
